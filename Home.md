@@ -51,6 +51,12 @@
 
 ### 社團列表與簡介
 
+### 常用連結
+* 學校信箱
+* 選課系統
+* 圖書館書籍查詢
+* and more
+
 ## Task 2 - Technical Details
 ## Interface
 * 參考設計：[台大人入口網的「App 排版」](https://my.ntu.edu.tw/)
