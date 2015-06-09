@@ -4,9 +4,15 @@
 * [三校聯盟](http://triangle.ntu.edu.tw/)
 * [師大首頁](http://www3.ntnu.edu.tw/)
 * [師大生活便利通](http://www.ga.ntnu.edu.tw/service/)
-待加其他常用處室
+* 待加其他常用處室
 
 ## Tasks 1 - Information
+### 圖書館
+* 自習室時間位置方法規則
+* 圖書館樓層使用方法規則
+* 線上借書線下借書方法規則
+* 2樓那什麼東西
+
 ### 教室租借
 規則、方法、連結等
 
@@ -16,20 +22,33 @@
 ### 診所資訊
 規則、方法、連結等
 
-###校車時間
+### 校車時間
 ![time](https://lh4.googleusercontent.com/wN4PUWyvHF-xmvIdenw8gn4xfRifYCadxeqGp55LgNpIMTWhgfniuqQMjQ=d)
 [三校](http://triangle.ntu.edu.tw/traffic.html)
 
-### 租屋資訊
-住宿輔導組。
-有人說前陣子大家都在找房子時網站居然倒了…
+### 住宿輔導組
+* 租屋資訊: 有人說前陣子大家都在找房子時網站居然倒了…
 
-### [所有 Facebook 粉專列表](http://www.facebook.com/notes/國立臺灣師範大學-national-taiwan-normal-university/校園各社團粉絲專頁暨fb社團一覽表/897355816959561)
-問題：是否加上更細組織（班級、系社團）？
+### 輔導中心
+* 諮商輔導服務
+
+### 社群網站
+* 校級
+* 系級
+* 班級
+* 社團
+* [所有 Facebook 粉專列表](http://www.facebook.com/notes/國立臺灣師範大學-national-taiwan-normal-university/校園各社團粉絲專頁暨fb社團一覽表/897355816959561)
+* 問題：是否加上社團
 
 ### 社團列表與簡介
 
 ## Task 2 - Technical Details
+## Interface
+* 參考設計：[台大人入口網的「App 排版」](https://my.ntu.edu.tw/)
+
+## Directory
+* 考慮皆已 md 為底，當 request 時[用 php 處理成 html ](https://www.google.com.tw/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=php%20convert%20markdown%20to%20html)送出
+* Alternatives?
 
 ## Task 3 - Features
 ### 隨機給建議 PRO Tip
@@ -47,3 +66,6 @@
 ### 今天要吃什麼
 會列出前三名
 [公館|本部]x[不限|素食|甜點]
+
+### Interactive Map
+攻略地圖：包含插座、廁所和公共座位等
