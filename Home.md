@@ -32,6 +32,8 @@
 ### 診所資訊
 規則、方法、連結等
 
+### 資訊中心資訊
+
 ### 校車時間
 ![time](https://lh4.googleusercontent.com/wN4PUWyvHF-xmvIdenw8gn4xfRifYCadxeqGp55LgNpIMTWhgfniuqQMjQ=d)
 [三校](http://triangle.ntu.edu.tw/traffic.html)
@@ -56,6 +58,8 @@
 * 學校信箱
 * 選課系統
 * 圖書館書籍查詢
+* moodle
+* [師大有開放式課程！？](http://ocw.lib.ntnu.edu.tw/)
 * and more
 
 ## Task 2 - Technical Details
