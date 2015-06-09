@@ -65,13 +65,16 @@
 要使用 github api 嗎?
 但我不認為大家會願意為了這個而辦 github 帳號，
 我有想打算用另一個方式取代。
+Y:參考：[SE](http://stackexchange.com/)、[We the People](https://petitions.whitehouse.gov/petitions)、[Change.org](https://www.change.org/petitions)
 
 ### wifi 自動登入
 要寫成手機app? 但前提是我們要先知道學校是怎麼判斷我們是否有登入。
+Y:我不太懂這個是什麼意思
 
 ### 今天要吃什麼
 會列出前三名
 [公館|本部]x[不限|素食|甜點]
+Potential of customization
 
 ### Interactive Map
 攻略地圖：包含插座、廁所和公共座位等
