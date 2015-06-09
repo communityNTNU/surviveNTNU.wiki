@@ -1,4 +1,10 @@
 # The Unofficial Definitive Survival Guide to Life at NTNU
+## Other details
+* Info: Mission and goal
+* Open source of core:content
+* Info: Contribution of all levels are welcomed
+* Content quality Assurance
+* Marketing
 
 ## Sources
 * [三校聯盟](http://triangle.ntu.edu.tw/)
