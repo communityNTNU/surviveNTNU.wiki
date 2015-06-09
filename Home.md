@@ -33,6 +33,7 @@
 規則、方法、連結等
 
 ### 資訊中心資訊
+規則、辦法、開放時間
 
 ### 校車時間
 ![time](https://lh4.googleusercontent.com/wN4PUWyvHF-xmvIdenw8gn4xfRifYCadxeqGp55LgNpIMTWhgfniuqQMjQ=d)
