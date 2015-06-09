@@ -13,6 +13,9 @@
 * 待加其他常用處室
 
 ## Tasks 1 - Information
+### 商家、地點資訊
+* open source platform
+
 ### 圖書館
 * 自習室時間位置方法規則
 * 圖書館樓層使用方法規則
