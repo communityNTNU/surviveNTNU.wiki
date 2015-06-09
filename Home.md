@@ -5,6 +5,7 @@
 * Info: Contribution of all levels are welcomed
 * Content quality Assurance
 * Marketing
+* Potential: Blog (as the likes of [this](http://www.stanforddaily.com/2015/06/08/air-conditioning-on-campus/))
 
 ## Sources
 * [三校聯盟](http://triangle.ntu.edu.tw/)
