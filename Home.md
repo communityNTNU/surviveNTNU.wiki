@@ -14,6 +14,9 @@
 * 待加其他常用處室
 
 ## Tasks 1 - Information
+### 學校東西使用教學
+* 校務系統怎麼用、怎麼查成績
+
 ### 商家、地點資訊
 * open source platform
 
@@ -21,6 +24,7 @@
 * 自習室時間位置方法規則
 * 圖書館樓層使用方法規則
 * 線上借書線下借書方法規則
+* 影印機怎麼用
 * 2樓那什麼東西
 
 ### 教室租借
@@ -82,9 +86,8 @@
 我有想打算用另一個方式取代。
 Y:參考：[SE](http://stackexchange.com/)、[We the People](https://petitions.whitehouse.gov/petitions)、[Change.org](https://www.change.org/petitions)
 
-### wifi 自動登入
-要寫成手機app? 但前提是我們要先知道學校是怎麼判斷我們是否有登入。
-Y:我不太懂這個是什麼意思
+### 師大API登入
+* 為 Issue Board 等功能
 
 ### 今天要吃什麼
 會列出前三名
