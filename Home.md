@@ -85,6 +85,7 @@
 但我不認為大家會願意為了這個而辦 github 帳號，
 我有想打算用另一個方式取代。
 Y:參考：[SE](http://stackexchange.com/)、[We the People](https://petitions.whitehouse.gov/petitions)、[Change.org](https://www.change.org/petitions)
+Confer: [馬上辦](http://www3.ntnu.edu.tw/portal/MSB/)
 
 ### 師大API登入
 * 為 Issue Board 等功能
