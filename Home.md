@@ -6,6 +6,7 @@
 * Content quality Assurance
 * Marketing
 * Potential: Blog (as the likes of [this](http://www.stanforddaily.com/2015/06/08/air-conditioning-on-campus/), eg 50元以下生存)
+* Potential: Student-taught class
 
 ## Sources
 * [三校聯盟](http://triangle.ntu.edu.tw/)
