@@ -1,5 +1,6 @@
 # The Unofficial Definitive Survival Guide to Life at NTNU
 ## Other details
+* 文案
 * Info: Mission and goal
 * Open source of core:content
 * Info: Contribution of all levels are welcomed
