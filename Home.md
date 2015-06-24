@@ -49,8 +49,10 @@
 規則、辦法、開放時間
 
 ### 校車時間
-![time](https://lh4.googleusercontent.com/wN4PUWyvHF-xmvIdenw8gn4xfRifYCadxeqGp55LgNpIMTWhgfniuqQMjQ=d)
-[三校](http://triangle.ntu.edu.tw/traffic.html)
+
+折兼整理成這個 [wiki](https://github.com/communityNTNU/surviveNTNU/wiki/校車表)
+<!--![time](https://lh4.googleusercontent.com/wN4PUWyvHF-xmvIdenw8gn4xfRifYCadxeqGp55LgNpIMTWhgfniuqQMjQ=d)
+[三校](http://triangle.ntu.edu.tw/traffic.html)-->
 
 ### 住宿輔導組
 * 租屋資訊: 有人說前陣子大家都在找房子時網站居然倒了…
