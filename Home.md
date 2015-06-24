@@ -50,8 +50,9 @@
 
 ### 校車時間
 
+![time](https://lh4.googleusercontent.com/wN4PUWyvHF-xmvIdenw8gn4xfRifYCadxeqGp55LgNpIMTWhgfniuqQMjQ=d)
+
 - 直接整理成這個 [wiki](https://github.com/communityNTNU/surviveNTNU/wiki/校車表)
-<!--![time](https://lh4.googleusercontent.com/wN4PUWyvHF-xmvIdenw8gn4xfRifYCadxeqGp55LgNpIMTWhgfniuqQMjQ=d)-->
 - [三校接駁車](http://triangle.ntu.edu.tw/traffic.html)
 
 ### 住宿輔導組
