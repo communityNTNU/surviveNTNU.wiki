@@ -1,13 +1,13 @@
-# The Unofficial Definitive Survival Guide to Life at NTNU
+# 師大生存手冊 NTNU Survival Guide
+## Goal
+我們的目標，是成為指引師大學生的一盞明燈，消除新生對師大校園的茫然，讓在校生的生活更加便利。我們蒐集並集合各式資訊，研究關於師大的制度和資源，製作清楚詳盡的解說；另外，我們提供學生生活其他面向的的建議，以及對師大周遭相關的導覽。這是一個公開且開放的計畫，任何人都可以參與，而任何參與的人也都可以決定自己參與的程度，有興趣者歡迎利用 [Facebook](https://www.facebook.com/ChihchengYuan) 聯繫我。
+
 ## Other details
-* 文案
-* Info: Mission and goal
-* Open source of core:content
+* Open source of content？
 * Info: Contribution of all levels are welcomed
 * Content quality Assurance
 * Marketing
 * Potential: Blog (as the likes of [this](http://www.stanforddaily.com/2015/06/08/air-conditioning-on-campus/), eg 50元以下生存)
-* Potential: Student-taught class
 * Unified Stylebook (disputes such as 與 及 和 並 且 而)
 
 ## Sources
