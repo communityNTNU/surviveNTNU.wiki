@@ -1,5 +1,6 @@
 ### 隨機給建議 PRO Tip
 每次到首頁會隨機給一個小建議
+[Prototype](https://github.com/RexYuan/Rex-one-page-DIY)
 * 如果不想被當成新手，師大路口綠燈時別急著走
 
 ### Issue Board
