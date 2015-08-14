@@ -1,7 +1,8 @@
 ### 隨機給建議 PRO Tip
 每次到首頁會隨機給一個小建議
 [Prototype](https://github.com/RexYuan/Rex-one-page-DIY)
-* 如果不想被當成新手，師大路口綠燈時別急著走
+* 如果不想被當成新手，師大路口綠燈時別急著走f
+使用者提交！利用[http://anonymonkey.com/](http://anonymonkey.com/)
 
 ### Issue Board
 要使用 github api 嗎?
@@ -20,3 +21,4 @@ Potential of customization
 
 ### Interactive Map
 攻略地圖：包含插座、廁所和公共座位等
+分層，互動式，GOOGLE MAP style
