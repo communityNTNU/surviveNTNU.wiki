@@ -1,4 +1,4 @@
-Testing
+注意:新生辦理選課前，請先至【師大首頁／[登入校務行政入口網](http://iportal.ntnu.edu.tw/ntnu/)】點 選【[首次帳號啟用](https://ap.itc.ntnu.edu.tw/nipinit/)】，依說明流程申請帳號並設定密碼，此帳號 密碼即為同學在校期間之選課帳號密碼
 
 Q:「加簽」是什麼，要如何加簽?
 
