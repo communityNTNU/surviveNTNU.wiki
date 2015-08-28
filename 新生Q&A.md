@@ -56,6 +56,9 @@ Q.7:學校圖書館有什麼資源?我要如何使用?
 
 A.7:可以至SurvivalNTNU的「[圖書館](http://survive.coursentnu.com/lib/)」篇章快速取得所需的資訊。
 
+學校詳細選課說明可詳閱此文件:
+http://www.ntnu.edu.tw/aa/file/grad_webcourse_1.pdf
+
 ##轉學生Q&A
 
 Q.1.請問師大抵免是何時開始呢？
