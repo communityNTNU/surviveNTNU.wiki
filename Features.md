@@ -25,3 +25,22 @@ Potential of customization
 
 ### 行事曆
 [來源](http://www.ntnu.edu.tw/aa/calendar.html) 做成 Google Calendar style
+
+ntnu plan
+survive guide
+survive map
+survive umbrella
+survive power
+survive advertising
+survive tour
+course tracker
+course simulation
+course advertising
+course secondhand book trade
+course exam archive library
+course recommender
+teach website
+teach recruit
+community website
+community recruit
+community blog
