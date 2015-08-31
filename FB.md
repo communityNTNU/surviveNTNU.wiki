@@ -76,112 +76,58 @@
 
 # 社團
 
-[學生會](https://www.facebook.com/NTNUstudentA)
-
-[學生議會](https://www.facebook.com/ntnustudentcongress)
-
-[學生會學生評議會](https://www.facebook.com/ntnusj)
-
-[學生會選舉委員會](https://www.facebook.com/ntnuvote)
-
-[師大青年社](https://www.facebook.com/NTNU.Youth)
-
-[人文學社](https://www.facebook.com/ntnuhumanity)
-[人文學社](https://www.facebook.com/groups/ntnuhumanity/)
-
-[中道學社](https://www.facebook.com/groups/235009579874181/)
-
-[創意 3C 社](https://www.facebook.com/ntnu3c)
-
-[懸河社](https://www.facebook.com/ntnudc)
-
-[原住民研究社](https://www.facebook.com/groups/ntnuorigin/)
-
-[聖經研習社](https://www.facebook.com/groups/179041945477889/)
-
-[汽機車研究社](https://www.facebook.com/groups/288094147932163/)
-
-[創意機械研究社](https://www.facebook.com/ntnucmrc)
-[創意機械研究社](https://www.facebook.com/groups/220637094793974/)
-
-[動物權利促進陣線](https://www.facebook.com/groups/509864882472882/)
-
-身心成長發展研究社
- 
-[室內設計研究社](https://www.facebook.com/ntnuidcclub)
-
-[領袖教育學社](https://www.facebook.com/ntnulecfanpage)
-[領袖教育學社](https://www.facebook.com/ntnuleadergetready)
-
-[福智青年社](https://www.facebook.com/NTNUyouth.blisswisdom)
-
-[占星術暨塔羅牌研究社](https://www.facebook.com/ntnu.astrology)
-[占星術暨塔羅牌研究社](https://www.facebook.com/groups/1425406037707078/)
-
-[崇德社](https://www.facebook.com/CDYoungNTNU)
-[崇德社](https://www.facebook.com/groups/192185570793964/)
-
-[法輪大法社](https://www.facebook.com/falundafainntnu)
-
-[模擬聯合國社](https://www.facebook.com/NTNUMUN3)
-
-[性壇社](https://www.facebook.com/groups/136300209747629/)
-[性壇社](https://www.facebook.com/NTNUgamily)
-
-[師大易學五術研究社](https://www.facebook.com/groups/412223038806868/)
-
-[國會研習社](https://www.facebook.com/ntnucsc)
-
-[如來實證社](https://www.facebook.com/ntnurulai)
-
-[英美詩歌社](https://www.facebook.com/groups/321706777910434/)
-
-[禪學社](https://www.facebook.com/groups/250009145103010/)
-
-[中智佛學社](https://www.facebook.com/ntnuwisdom)
-
-[信鴿社](https://www.facebook.com/groups/244789288884532/)
-
-[投資理財社]
-(https://www.facebook.com/groups/230165557102889/)
-
-[陶瓷工藝社](https://www.facebook.com/CeramicClub.NTNU)
-[陶瓷工藝社](https://www.facebook.com/groups/256899487686777/)
-
-[南廬吟社](https://www.facebook.com/pages/%E5%8D%97%E5%BB%AC%E5%90%9F%E7%A4%BE/425397360836009)
-[南廬吟社](https://www.facebook.com/groups/nanlu/)
-
-[噴泉詩社](https://www.facebook.com/FountainPoem)
-[噴泉詩社](https://www.facebook.com/groups/127128904026396/)
-
-[師大青年寫作協會](https://www.facebook.com/ntnumusesociety)
-
-[工藝設計研究社](https://www.facebook.com/WeiShouChuangGuShiJi)
-[工藝設計研究社](https://www.facebook.com/groups/164826356912703/)
-
-[美術研究社](https://www.facebook.com/ntnuartclub)
-[美術研究社](https://www.facebook.com/groups/281876018496912/)
-
-美食研習社
-
-[師大攝影社](https://www.facebook.com/ntnuphotoclub)
-[師大攝影社](https://www.facebook.com/groups/535745216439064/)
-
-[愛樂社](https://www.facebook.com/ntnuphilharmonic)
-
-[動畫漫畫研究社](https://www.facebook.com/ntnuac)
-
-[派緹甜點社](https://www.facebook.com/petitsweet2014)
-
-[咖啡研習社](https://www.facebook.com/ShiDaKaFei)
-
-[橋藝社](https://www.facebook.com/groups/187171691294040/)
-
-[象棋社](https://www.facebook.com/groups/139229679464948/)
-
-[話劇研究社](https://www.facebook.com/ntnujustplay)
-
-[角色扮演社](https://www.facebook.com/ntnucosplay)
+粉絲專頁 | 社團
+------- | ---
+[學生會](https://www.facebook.com/NTNUstudentA)|
+[學生議會](https://www.facebook.com/ntnustudentcongress)|
+[學生會學生評議會](https://www.facebook.com/ntnusj)|
+[學生會選舉委員會](https://www.facebook.com/ntnuvote)|
+[師大青年社](https://www.facebook.com/NTNU.Youth)|
+[人文學社](https://www.facebook.com/ntnuhumanity)|
+ |[人文學社](https://www.facebook.com/groups/ntnuhumanity/)
+ |[中道學社](https://www.facebook.com/groups/235009579874181/)
+[創意 3C 社](https://www.facebook.com/ntnu3c)|
+[懸河社](https://www.facebook.com/ntnudc)|
+ |[原住民研究社](https://www.facebook.com/groups/ntnuorigin/)
+ |[聖經研習社](https://www.facebook.com/groups/179041945477889/)
+ |[汽機車研究社](https://www.facebook.com/groups/288094147932163/)
+[創意機械研究社](https://www.facebook.com/ntnucmrc)|[創意機械研究社](https://www.facebook.com/groups/220637094793974/)
+ |[動物權利促進陣線](https://www.facebook.com/groups/509864882472882/)
+身心成長發展研究社| 
+[室內設計研究社](https://www.facebook.com/ntnuidcclub)|
+[領袖教育學社](https://www.facebook.com/ntnulecfanpage)|
+[領袖教育學社](https://www.facebook.com/ntnuleadergetready)|
+[福智青年社](https://www.facebook.com/NTNUyouth.blisswisdom)|
+[占星術暨塔羅牌研究社](https://www.facebook.com/ntnu.astrology)|[占星術暨塔羅牌研究社](https://www.facebook.com/groups/1425406037707078/)
+[崇德社](https://www.facebook.com/CDYoungNTNU)|[崇德社](https://www.facebook.com/groups/192185570793964/)
+[法輪大法社](https://www.facebook.com/falundafainntnu)|
+[模擬聯合國社](https://www.facebook.com/NTNUMUN3)|
+ |[性壇社](https://www.facebook.com/groups/136300209747629/)
+[性壇社](https://www.facebook.com/NTNUgamily)|
+ |[師大易學五術研究社](https://www.facebook.com/groups/412223038806868/)
+[國會研習社](https://www.facebook.com/ntnucsc)|
+[如來實證社](https://www.facebook.com/ntnurulai)|
+ |[英美詩歌社](https://www.facebook.com/groups/321706777910434/)
+ |[禪學社](https://www.facebook.com/groups/250009145103010/)
+[中智佛學社](https://www.facebook.com/ntnuwisdom)|
+ |[信鴿社](https://www.facebook.com/groups/244789288884532/)
+ |[投資理財社](https://www.facebook.com/groups/230165557102889/)
+[陶瓷工藝社](https://www.facebook.com/CeramicClub.NTNU)|[陶瓷工藝社](https://www.facebook.com/groups/256899487686777/)
+[南廬吟社](https://www.facebook.com/pages/%E5%8D%97%E5%BB%AC%E5%90%9F%E7%A4%BE/425397360836009)|[南廬吟社](https://www.facebook.com/groups/nanlu/)
+[噴泉詩社](https://www.facebook.com/FountainPoem)|[噴泉詩社](https://www.facebook.com/groups/127128904026396/)
+[師大青年寫作協會](https://www.facebook.com/ntnumusesociety)|
+[工藝設計研究社](https://www.facebook.com/WeiShouChuangGuShiJi)|[工藝設計研究社](https://www.facebook.com/groups/164826356912703/)
+[美術研究社](https://www.facebook.com/ntnuartclub)|[美術研究社](https://www.facebook.com/groups/281876018496912/)
+美食研習社|
+[師大攝影社](https://www.facebook.com/ntnuphotoclub)|[師大攝影社](https://www.facebook.com/groups/535745216439064/)
+[愛樂社](https://www.facebook.com/ntnuphilharmonic)|
+[動畫漫畫研究社](https://www.facebook.com/ntnuac)|
+[派緹甜點社](https://www.facebook.com/petitsweet2014)|
+[咖啡研習社](https://www.facebook.com/ShiDaKaFei)|
+ |[橋藝社](https://www.facebook.com/groups/187171691294040/)
+ |[象棋社](https://www.facebook.com/groups/139229679464948/)
+[話劇研究社](https://www.facebook.com/ntnujustplay)|
+[角色扮演社](https://www.facebook.com/ntnucosplay)|
 [角色扮演社](https://www.facebook.com/groups/213894938788048/)
 [角色扮演社](https://www.facebook.com/groups/523221254361724/)
 
