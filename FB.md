@@ -40,41 +40,39 @@
  |[設計學系](https://www.facebook.com/groups/340834105999011/?ref=ts&fref=ts)
 ## 科技與工程學院
 
-[工業教育學系](https://www.facebook.com/ntnuiestudent?ref=ts&fref=ts)
-
-[科技應用與人力資源發展學系](https://www.facebook.com/groups/NTNU.TAHRD/?ref=ts&fref=ts)
-[科技應用與人力資源發展學系](https://www.facebook.com/NTNUTAHRD.A?ref=ts&fref=ts)
-
-圖文傳播學系
-
-[機電工程學系](https://www.facebook.com/groups/201079729945147/?ref=ts&fref=ts)
-
-電機工程學系
+粉絲專頁 | 社團
+------- | ---
+[工業教育學系](https://www.facebook.com/ntnuiestudent?ref=ts&fref=ts)|
+[科技應用與人力資源發展學系](https://www.facebook.com/NTNUTAHRD.A?ref=ts&fref=ts)|[科技應用與人力資源發展學系](https://www.facebook.com/groups/NTNU.TAHRD/?ref=ts&fref=ts)
+圖文傳播學系|
+ |[機電工程學系](https://www.facebook.com/groups/201079729945147/?ref=ts&fref=ts)
+電機工程學系|
 
 ## 運動與休閒學院
 
-[體育學系](https://www.facebook.com/groups/315796745220968/?ref=ts&fref=ts)
-[體育學系](https://www.facebook.com/ntnupe2011?ref=ts&fref=ts)
-
-[運動競技學系](https://www.facebook.com/groups/333323800082723/?ref=ts&fref=ts)
+粉絲專頁 | 社團
+------- | ---
+[體育學系](https://www.facebook.com/ntnupe2011?ref=ts&fref=ts)|[體育學系](https://www.facebook.com/groups/315796745220968/?ref=ts&fref=ts)
+ |[運動競技學系](https://www.facebook.com/groups/333323800082723/?ref=ts&fref=ts)
 
 ## 國際與社會科學學院
 
-[華語文教學系](https://www.facebook.com/groups/141373553045/?ref=ts&fref=ts
-)
-
-[東亞學系](https://www.facebook.com/pages/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8%E6%9D%B1%E4%BA%9E%E5%AD%B8%E7%B3%BB%E5%AD%B8%E6%9C%83/476911352435776?ref=ts&fref=ts)
-
-[應用華語文學系](https://www.facebook.com/groups/aclc.ntnu/?ref=ts&fref=ts)
+粉絲專頁 | 社團
+------- | ---
+ |[華語文教學系](https://www.facebook.com/groups/141373553045/?ref=ts&fref=ts)
+[東亞學系](https://www.facebook.com/pages/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8%E6%9D%B1%E4%BA%9E%E5%AD%B8%E7%B3%BB%E5%AD%B8%E6%9C%83/476911352435776?ref=ts&fref=ts)|
+ | [應用華語文學系](https://www.facebook.com/groups/aclc.ntnu/?ref=ts&fref=ts)
 
 ## 音樂學院
-
-[音樂學系](https://www.facebook.com/ntnu.music?ref=ts&fref=ts)
+粉絲專頁 | 社團
+------- | ---
+[音樂學系](https://www.facebook.com/ntnu.music?ref=ts&fref=ts)|
 
 
 ## 管理學院
-
-[企業管理學系](https://www.facebook.com/ntnubaba?ref=ts&fref=ts)
+粉絲專頁 | 社團
+------- | ---
+[企業管理學系](https://www.facebook.com/ntnubaba?ref=ts&fref=ts)|
 
 # 社團
 
