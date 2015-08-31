@@ -12,39 +12,32 @@
 [特殊教育學系](https://www.facebook.com/pages/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%B8%AB%E7%AF%84%E5%A4%A7%E5%AD%B8%E7%89%B9%E6%AE%8A%E6%95%99%E8%82%B2%E5%AD%B8%E7%B3%BB-Department-of-Special-Education-NTNU/563065507092130?ref=ts&fref=ts) | [特殊教育學系](https://www.facebook.com/groups/268969123118294/?ref=ts&fref=ts)
 
 ## 文學院
-f
-[國文學系](https://www.facebook.com/pages/%E8%87%BA%E5%B8%AB%E5%A4%A7%E5%9C%8B%E6%96%87%E7%B3%BB%E5%AD%B8%E6%9C%83/428112560546216?ref=ts&fref=ts)
-[國文學系](https://www.facebook.com/groups/192462350790968/?ref=ts&fref=ts)
 
-[英語學系](https://www.facebook.com/groups/101772036544379/?ref=ts&fref=ts)
-[英語學系](https://www.facebook.com/groups/226308574163594/?ref=ts&fref=ts)
-
-[歷史學系](https://www.facebook.com/NTNUHIS?ref=ts&fref=ts)
-
-[地理學系](https://www.facebook.com/groups/542976799088936/?ref=ts&fref=ts)
-
-台灣語文學系
+粉絲專頁 | 社團
+------- | ---
+[國文學系](https://www.facebook.com/pages/%E8%87%BA%E5%B8%AB%E5%A4%A7%E5%9C%8B%E6%96%87%E7%B3%BB%E5%AD%B8%E6%9C%83/428112560546216?ref=ts&fref=ts) | [國文學系](https://www.facebook.com/groups/192462350790968/?ref=ts&fref=ts)
+ |[英語學系](https://www.facebook.com/groups/101772036544379/?ref=ts&fref=ts)
+ |[英語學系](https://www.facebook.com/groups/226308574163594/?ref=ts&fref=ts)
+[歷史學系](https://www.facebook.com/NTNUHIS?ref=ts&fref=ts)|
+ |[地理學系](https://www.facebook.com/groups/542976799088936/?ref=ts&fref=ts)
+台灣語文學系|
 
 ## 理學院
 
-[數學系](https://www.facebook.com/groups/121229004878066/?ref=ts&fref=ts)
-
-[物理學系](https://www.facebook.com/groups/114149441992861/?ref=ts&fref=ts)
-
-化學系
-
-[生命科學系](https://www.facebook.com/groups/228897860486053/?ref=ts&fref=ts)
-
-[地球科學系](https://www.facebook.com/groups/ntnues/?ref=ts&fref=ts)
-
-[資訊工程學系](https://www.facebook.com/ntnucsieclub?ref=ts&fref=ts)
+粉絲專頁 | 社團
+------- | ---
+ |[數學系](https://www.facebook.com/groups/121229004878066/?ref=ts&fref=ts)
+ |[物理學系](https://www.facebook.com/groups/114149441992861/?ref=ts&fref=ts)
+化學系|
+ |[生命科學系](https://www.facebook.com/groups/228897860486053/?ref=ts&fref=ts)
+ |[地球科學系](https://www.facebook.com/groups/ntnues/?ref=ts&fref=ts)
+[資訊工程學系](https://www.facebook.com/ntnucsieclub?ref=ts&fref=ts)|
 
 ## 藝術學院
-
-[美術學系](https://www.facebook.com/GuoLiTaiWanShiFanDaXueMeiShuXueXiXiXueHui?fref=ts)
-
-[設計學系](https://www.facebook.com/groups/340834105999011/?ref=ts&fref=ts)
-
+粉絲專頁 | 社團
+------- | ---
+[美術學系](https://www.facebook.com/GuoLiTaiWanShiFanDaXueMeiShuXueXiXiXueHui?fref=ts)|
+ |[設計學系](https://www.facebook.com/groups/340834105999011/?ref=ts&fref=ts)
 ## 科技與工程學院
 
 [工業教育學系](https://www.facebook.com/ntnuiestudent?ref=ts&fref=ts)
