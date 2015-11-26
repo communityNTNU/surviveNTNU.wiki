@@ -1,21 +1,5 @@
-# surviveNTNU
-由學生建立、為學生設計的非官方師大生存手冊。
-## Goal
-我們的目標，是成為指引師大學生的一盞明燈，消除新生對師大校園的茫然，並讓在校生的生活更加便利。我們蒐集並集合各式資訊，研究關於師大的制度和資源，製作清楚詳盡的解說；另外，我們提供學生生活其他面向的的建議，以及對師大周遭相關的導覽。這是一個公開且開放的計畫，任何人都可以參與，而任何參與的人也都可以決定自己參與的程度，有興趣者歡迎利用 [Facebook](https://www.facebook.com/ChihchengYuan) 聯繫我。
+# 如何撰寫
+點右上角綠色的 "New Page"，然後就能開心的頁面寫你的攻略了！記得寫完後要按右下角的 "Save Page" 存起來！提交後，會有人幫忙加進網站裡！
 
-## Get Involved
-師大生存手冊是一個公開且開放的計畫，意味著每個人都可以作出貢獻，不管貢獻程度是大還是小。所有蒐集到的資訊，都將會集中在師大生存手冊（surviveNTNU）的 GitHub Repository 上，而師大生存手冊網站的原始碼，也將會公開地放在同個地方。我們期待在各個方面、各種程度地貢獻，不管你是對網站技術有研究，或是在美術設計有經驗，抑或是只想幫忙蒐集整理資料，甚至你不知道你可以做什麼，但是想要加入，都非常歡迎傳個訊息給我們！
-
-## 事項
-我們目前將預計處理事項分為三點，第一點為說明書式的資源與資訊蒐集與整理，第二點為包含軟體及設計的技術層面，第三點是除了純粹素樸的資料以外的實驗性功能。不知道從何開始嗎？Start [HERE](https://github.com/communityNTNU/surviveNTNU/wiki/%E6%8C%87%E5%8D%97%E5%80%91)!
-- Task 1 - [資源＆資訊](https://github.com/communityNTNU/surviveNTNU/wiki/資源＆資訊)
-- Task 2 - [技術層面](https://github.com/communityNTNU/surviveNTNU/wiki/技術層面)
-- Task 3 - [實驗性功能](https://github.com/communityNTNU/surviveNTNU/wiki/Features)
-
-## Other details
-* Open source of content？
-* Info: Contribution of all levels are welcomed
-* Content quality Assurance
-* Marketing
-* Potential: Blog (as the likes of [this](http://www.stanforddaily.com/2015/06/08/air-conditioning-on-campus/), eg 50元以下生存)
-* Unified Stylebook (disputes such as 與 及 和 並 且 而) => 教學撰寫指南
+# 資源
+* [照片](https://drive.google.com/folderview?id=0BxL1pmkObyq2fmFkbUVQUlpxSFYwelFvSGwwMERoYkpNZXBCNjVHRlY1ekpPOTU4cTM4LXM&usp=sharing)
